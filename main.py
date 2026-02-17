@@ -52,7 +52,6 @@ class InnovationLifecycle:
             print(f"ІННОВАЦІЯ '{self.name}' УСПІШНО ПРОЙШЛА ПОВНИЙ ЦИКЛ.")
             print("="*50)
 
-# Запуск програми
 if __name__ == "__main__":
     innovation = InnovationLifecycle("AnyPay Crypto-Gateway")
     innovation.run_simulation()
